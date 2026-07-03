@@ -14,7 +14,7 @@ CFLAGS="$CPPFLAGS $CPICFLAGS $CFLAGS"
 echo set CFLAGS=$CFLAGS
 export CFLAGS
 
-CXX=`"${R_HOME}/bin${R_ARCH_BIN}/R" CMD config CXX11`
+CXX=`"${R_HOME}/bin${R_ARCH_BIN}/R" CMD config CXX`
 echo set CXX=$CXX
 export CXX
 
